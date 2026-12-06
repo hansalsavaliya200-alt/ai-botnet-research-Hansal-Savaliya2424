@@ -13,7 +13,7 @@
 |---|---|
 | Technical report | [PDF](report/technical-report.pdf) · [Markdown source](report/technical-report.md) |
 | Presentation | [PDF slides](slides/ai-botnet-research-slides.pdf) · [Editable PowerPoint](slides/ai-botnet-research-slides.pptx) |
-| Video walkthrough | Pending publication to YouTube (Unlisted), Loom, or Google Drive |
+| Video walkthrough | [Watch the technical walkthrough](https://drive.google.com/file/d/1yPQhLbjSQtbRWw0oOXj0DSTwrPDQ_Sgh/view?usp=sharing) |
 | Public repository | [GitHub](https://github.com/hansalsavaliya200-alt/ai-botnet-research-Hansal-Savaliya2424) |
 
 ## Research coverage

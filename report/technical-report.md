@@ -25,7 +25,7 @@ The project contains **four topic analyses**, **three YARA rules**, **four Sigma
 
 **Evidence labels:** `[EVIDENCED]` means directly reported by a cited source; `[INFERRED]` marks an interpretation attributed to a researcher or this analysis; `[CONCEPTUAL]` marks a hypothetical variant rather than a confirmed incident.
 
-**Submission links:** [Public repository](https://github.com/hansalsavaliya200-alt/ai-botnet-research-Hansal-Savaliya2424) · Video walkthrough: pending publication.
+**Submission links:** [Public repository](https://github.com/hansalsavaliya200-alt/ai-botnet-research-Hansal-Savaliya2424) · [Video walkthrough](https://drive.google.com/file/d/1yPQhLbjSQtbRWw0oOXj0DSTwrPDQ_Sgh/view?usp=sharing).
 
 ## 1. Research objectives
 
